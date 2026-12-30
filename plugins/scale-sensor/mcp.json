@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scale-sensor": {
+      "type": "http",
+      "url": "https://core.scalesensor.com/mcp/read"
+    }
+  }
+}

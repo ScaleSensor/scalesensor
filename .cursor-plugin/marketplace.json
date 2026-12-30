@@ -1,0 +1,17 @@
+{
+  "name": "scale-sensor",
+  "owner": {
+    "name": "Scale Sensor",
+    "email": "tech@scalesensor.com"
+  },
+  "metadata": {
+    "description": "Scale Sensor plugins for app teams"
+  },
+  "plugins": [
+    {
+      "name": "scale-sensor",
+      "source": "./plugins/scale-sensor",
+      "description": "Ask about your app reviews, refunds, revenue and ad returns. View only."
+    }
+  ]
+}

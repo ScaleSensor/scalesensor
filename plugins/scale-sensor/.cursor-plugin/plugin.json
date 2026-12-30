@@ -1,0 +1,29 @@
+{
+  "name": "scale-sensor",
+  "displayName": "Scale Sensor",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "grokbot": "never"
+  },
+  "description": "Ask about your app reviews, refunds, revenue and ad returns. View only.",
+  "author": {
+    "name": "Scale Sensor",
+    "email": "tech@scalesensor.com"
+  },
+  "publisher": "Scale Sensor",
+  "homepage": "https://scalesensor.com/mcp",
+  "repository": "https://github.com/ScaleSensor/scalesensor",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "app reviews",
+    "refunds",
+    "app revenue",
+    "roas",
+    "app store",
+    "google play",
+    "mcp"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
