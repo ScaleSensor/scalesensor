@@ -5,7 +5,7 @@
   "minClientVersions": {
     "grokbot": "never"
   },
-  "description": "Ask about your app reviews, refunds, revenue and ad returns. View only.",
+  "description": "App Store and Google Play analytics for mobile app teams. Ask about app reviews, ratings, refunds, app revenue, ad spend and ROAS in plain words. Read-only: it connects to your Scale Sensor account and cannot change anything in it.",
   "author": {
     "name": "Scale Sensor",
     "email": "tech@scalesensor.com"
@@ -19,6 +19,9 @@
     "app reviews",
     "refunds",
     "app revenue",
+    "ad spend",
+    "app analytics",
+    "mobile app",
     "roas",
     "app store",
     "google play",
