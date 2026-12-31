@@ -205,6 +205,7 @@ Read more on the [security page](https://scalesensor.com/security?utm_source=git
 - Read the [docs](https://scalesensor.com/docs?utm_source=github&utm_medium=readme) or the [help center](https://scalesensor.com/help?utm_source=github&utm_medium=readme)
 - Found a mistake in a guide? Open an issue in this repository
 - Account or billing question: email [hello@scalesensor.com](mailto:hello@scalesensor.com)
+- Read our [Privacy Policy](https://scalesensor.com/privacy?utm_source=github&utm_medium=readme)
 - Security report: see [security.txt](https://scalesensor.com/.well-known/security.txt)
 
 **Follow us**
