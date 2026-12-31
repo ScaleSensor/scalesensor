@@ -8,7 +8,7 @@ ASO Sensor has no separate docs site yet, so this page is the setup guide. See e
 
 ASO Sensor tracks your keyword ranks every day on the App Store and Google Play, for your app and its competitors. It explains rank drops, watches competitors change their listings, helps you plan your listing with AI drafts, and gives every listing update a verdict: worked, didn't work or inconclusive.
 
-ASO Sensor is free on every Scale Sensor account, with every feature included.
+ASO Sensor is free during beta on every Scale Sensor account, with every feature included.
 
 ## Before you start
 

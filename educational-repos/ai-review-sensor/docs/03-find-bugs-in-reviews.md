@@ -179,4 +179,4 @@ Note that 2.2 has fewer reviews in total than 2.1, but its bug share is much hig
 
 [← Previous: How to analyze App Store customer reviews](02-analyze-app-store-customer-reviews.md) · [All tutorials](README.md) · [Next: How to reply to app reviews (with examples) →](04-reply-to-app-reviews.md)
 
-<sub>Want this done automatically? AI Review Sensor brings your App Store, Google Play and Google Business Profile reviews into one inbox, sorts them by sentiment, topic and intent, and drafts replies in your brand voice that nothing posts until you approve. [Start free](https://aireviewsensor.com/?utm_source=github&utm_medium=docs&utm_campaign=ai-review-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? AI Review Sensor brings your App Store, Google Play and Google Business Profile reviews, plus Instagram and Facebook comments, into one inbox, sorts them by sentiment, topic and intent, and drafts replies in your brand voice that nothing posts until you approve. [Start free](https://aireviewsensor.com/?utm_source=github&utm_medium=docs&utm_campaign=ai-review-sensor-tutorials), no credit card required.</sub>

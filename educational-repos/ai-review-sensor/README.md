@@ -22,22 +22,22 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
+  <img src="assets/overview-light.svg" alt="Diagram: App Store, Google Play and Google Business Profile reviews, and Instagram and Facebook comments, flow into AI Review Sensor." width="100%">
 </picture>
 
 </div>
 
 <br>
 
-Turn app reviews into growth. **AI Review Sensor** brings App Store, Google Play and Google Business Profile reviews into one inbox and drafts replies in your brand voice and the reviewer's language. Nothing is posted unless you approve it, directly or through a rule.
+Turn app reviews into growth. **AI Review Sensor** brings App Store, Google Play and Google Business Profile reviews, plus Instagram and Facebook comments and messages, into one inbox and drafts replies in your brand voice and the reviewer's language. Nothing is posted unless you approve it, directly or through a rule.
 
-New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=github&utm_medium=readme) with no credit card. Google Play and Google Business Profile connect with a sign-in; Apple takes an App Store Connect API key.
+New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=github&utm_medium=readme) with no credit card. Google Play, Google Business Profile, Instagram and Facebook connect with a sign-in; Apple takes an App Store Connect API key.
 
 ## What it does
 
 | Feature | What you get |
 |---|---|
-| **One review inbox** | App Store, Google Play and Google Business Profile reviews in one place |
+| **One review inbox** | App Store, Google Play and Google Business Profile reviews, plus Instagram and Facebook comments and messages |
 | **Replies in your voice** | AI drafts in a brand voice you set per app, in the reviewer's language |
 | **You stay in control** | Drafts wait for approval. Auto Send is a separate opt-in switch with rules, and low-star, spam and refund reviews always wait for a person |
 | **Spam protection** | Spam and abuse are flagged as they arrive and never answered automatically (Starter and Pro) |
@@ -52,8 +52,10 @@ New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=gith
 | Apple App Store | App Store Connect API key |
 | Google Play | Sign in with Google and pick your apps |
 | Google Business Profile | Sign in with Google and pick your locations |
+| Instagram | Sign in with a Business or Creator account |
+| Facebook | Sign in and pick your Pages |
 
-Official platform APIs only: AI Review Sensor never signs in to a store as you and never sees your passwords. Your reviews and replies are never used to train a model and never sold. On Starter and Pro, the [MCP connector](https://aireviewsensor.com/mcp) lets Claude or Codex read only your spam-flagged reviews and file the reports in your own browser.
+Official platform APIs only: AI Review Sensor never signs in to a store as you and never sees your passwords. Your reviews and replies are never used to train a model and never sold. The [MCP connector](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) lets AI apps such as Claude read your reviews and insights. On Starter and Pro, Claude or Codex can also report spam-flagged reviews in your own browser.
 
 Setup steps, what you need and the limits: [AI Review Sensor docs](../../docs/ai-review-sensor.md).
 

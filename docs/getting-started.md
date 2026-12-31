@@ -12,7 +12,7 @@ The first sign-in walks you through a short setup:
 
 1. A few questions about you and your apps.
 2. A recommended Sensor to start with.
-3. Choose a plan for each Sensor: Free, Starter or Pro. ROAS Sensor and ASO Sensor are free and have no plan to pick.
+3. Choose a plan for each Sensor: Free, Starter or Pro. ROAS Sensor and ASO Sensor are free during beta and have no plan to pick.
 4. Review your choice. If anything is paid, you check out through Paddle.
 
 You connect your apps and accounts inside each Sensor after this. Apps are unlimited.

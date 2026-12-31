@@ -48,7 +48,7 @@ When a customer asks Apple for a refund, Apple sends your app a refund request (
 
 | | Free | Starter | Pro |
 |---|---|---|---|
-| Refunds defended | $1,000 in total (one time) | $2,500 a month | Unlimited |
+| Refunds defended | $1,000 in total (one time) | $1,000 a month | Unlimited |
 | Apps | Unlimited | Unlimited | Unlimited |
 | Team members and forwarding | | Yes | Yes |
 

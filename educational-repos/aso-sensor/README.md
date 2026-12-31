@@ -7,7 +7,7 @@
 **Track every change. Prove every win. Plan every move.**
 
 [![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://asosensor.com?utm_source=github&utm_medium=readme)
-[![price: free](https://img.shields.io/badge/price-free-0EA5E9?style=flat-square)](https://asosensor.com/pricing?utm_source=github&utm_medium=readme)
+[![price: free during beta](https://img.shields.io/badge/price-free_during_beta-0EA5E9?style=flat-square)](https://asosensor.com/pricing?utm_source=github&utm_medium=readme)
 [![ranks: daily](https://img.shields.io/badge/ranks-daily-0EA5E9?style=flat-square)](#what-it-does)
 [![stores: App Store | Google Play](https://img.shields.io/badge/stores-App_Store_%7C_Google_Play-0EA5E9?style=flat-square)](#connects-to)
 
@@ -29,7 +29,7 @@
 
 Track every change. Prove every win. Plan every move. **ASO Sensor** watches your keywords, rankings, competitors and store listing changes on the App Store and Google Play, and tells you which changes worked.
 
-New to ASO Sensor? [Start free](https://asosensor.com?utm_source=github&utm_medium=readme). It is free on every Scale Sensor account. Add any app by searching or pasting its store link.
+New to ASO Sensor? [Start free](https://asosensor.com?utm_source=github&utm_medium=readme). It is free during beta on every Scale Sensor account. Add any app by searching or pasting its store link.
 
 ## What it does
 

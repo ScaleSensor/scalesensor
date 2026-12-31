@@ -38,6 +38,8 @@ Setup steps: [Refund Sensor docs](refund-sensor.md)
 | App Store Connect | App Store Connect API key with Admin or App Manager access | Posts replies you approve |
 | Google Play | Sign in with a Google account that has Reply to reviews | Posts replies you approve |
 | Google Business Profile | Sign in with Google as owner or manager of the location | Posts replies you approve |
+| Instagram | Sign in with a Business or Creator account | Posts replies you approve |
+| Facebook | Sign in with an account that manages the Page | Posts replies you approve |
 
 Setup steps: [AI Review Sensor docs](ai-review-sensor.md)
 
@@ -70,8 +72,8 @@ ASO Sensor needs no connection to start. The optional ones unlock your own store
 | Integration | What you provide | What it can do |
 |---|---|---|
 | App Store and Google Play public listings | Nothing: add any app by search or store link | Read-only |
-| App Store Connect (optional) | App Store Connect API key | Reads store data |
-| Google Play Console (optional) | Google sign-in | Reads store data |
+| App Store Connect (optional) | App Store Connect API key | Reads store data. Sends listing text you approve to your draft version |
+| Google Play Console (optional) | Google sign-in | Reads store data. Updates your listing only when you press publish |
 | Apple Ads (optional) | Apple Ads connection | Read-only |
 
 Setup steps: [ASO Sensor docs](aso-sensor.md)
@@ -84,8 +86,10 @@ Setup steps: [ASO Sensor docs](aso-sensor.md)
 | App Store Server Notifications |  | ✓ |  | ✓ |  |
 | Google Play | ✓ | paused | ✓ | notifications | optional |
 | Google Business Profile |  |  | ✓ |  |  |
+| Instagram |  |  | ✓ |  |  |
+| Facebook Pages |  |  | ✓ |  |  |
 | Google Ads | ✓ |  |  | ✓ |  |
-| Meta | ✓ |  |  | ✓ |  |
+| Meta Ads | ✓ |  |  | ✓ |  |
 | TikTok | ✓ |  |  | ✓ |  |
 | Apple Ads (Search Ads) | ✓ |  |  | ✓ | optional |
 | Unity Ads | ✓ |  |  | ✓ |  |

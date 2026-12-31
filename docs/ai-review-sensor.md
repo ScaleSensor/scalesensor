@@ -6,7 +6,7 @@ The short version. The [full AI Review Sensor docs](https://aireviewsensor.com/d
 
 ## What it does
 
-AI Review Sensor brings App Store, Google Play and Google Business Profile reviews into one inbox. It sorts and translates each review and drafts a reply in your brand voice and the reviewer's language. A draft waits for a person, or posts by itself only when you turn on Auto-send and it passes your rules.
+AI Review Sensor brings App Store, Google Play and Google Business Profile reviews, plus Instagram and Facebook comments and messages, into one inbox. It sorts and translates each one and drafts a reply in your brand voice and the reviewer's language. A draft waits for a person, or posts by itself only when you turn on Auto-send and it passes your rules.
 
 ## Before you start
 
@@ -15,6 +15,8 @@ AI Review Sensor brings App Store, Google Play and Google Business Profile revie
 | Apple App Store | An App Store Connect API key with Admin or App Manager access (Issuer ID, Key ID, .p8 file). An In-App Purchase key will not work |
 | Google Play | A Google account with the **Reply to reviews** permission in the Play Console |
 | Google Business Profile | Owner or manager access to the location |
+| Instagram | A Business or Creator account |
+| Facebook | An account that can manage your Page |
 
 ## Quick start
 
@@ -31,6 +33,8 @@ AI Review Sensor brings App Store, Google Play and Google Business Profile revie
 | Apple App Store | App Store Connect API key, one storefront per app connection | Yes |
 | Google Play | Sign in with Google and pick your apps | Yes, if the account has Reply to reviews |
 | Google Business Profile | Sign in with Google and pick your locations | Yes |
+| Instagram | Sign in with Instagram | Yes. Messages within 24 hours of the customer's last one |
+| Facebook | Sign in with Facebook and pick your Pages | Yes. Messages within 24 hours of the customer's last one |
 
 New reviews sync about every 30 minutes, and **Sync now** pulls them at once.
 
@@ -62,7 +66,7 @@ New reviews sync about every 30 minutes, and **Sync now** pulls them at once.
 
 | | Free | Starter | Pro |
 |---|---|---|---|
-| AI drafts | 1,000 to start (one time, does not reset) | 10,000 a month | Unlimited |
+| AI drafts | 1,000 to start (one time, does not reset) | 1,000 a month | Unlimited |
 | Apps | Unlimited | Unlimited | Unlimited |
 | Team members | | Yes | Yes |
 | Spam protection and keyword suggestions | | Yes | Yes |
@@ -79,7 +83,7 @@ You get warnings at 80%, 90% and 100% of your drafts. At the limit only new draf
 
 - Official platform APIs only. It never signs in to a store as you and never receives your store passwords.
 - Keys and tokens are encrypted at rest and never shown again after you save them.
-- Your reviews and replies are never used to train a model and never sold. The MCP connector sees only spam-flagged reviews.
+- Your reviews and replies are never used to train a model and never sold. The [MCP connector](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) lets the AI app you connect read your reviews and insights, not only spam-flagged reviews.
 
 ---
 

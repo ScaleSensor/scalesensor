@@ -8,7 +8,7 @@ The short version. The [full ROAS Sensor docs](https://roassensor.com/docs/intro
 
 ROAS Sensor follows the path from ad click to install or visit to sale, decides which ad earned the sale, and divides that revenue by what the ad cost. Revenue comes only from a signed store notification or your own server, never from the app or browser. When the evidence runs out, a sale is shown as unattributed instead of guessed.
 
-ROAS Sensor is free on every Scale Sensor account, with every feature included.
+ROAS Sensor is free during beta on every Scale Sensor account, with every feature included.
 
 ## Before you start
 

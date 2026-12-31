@@ -68,7 +68,7 @@ Google Ads offers no read-only sign-in scope, so the sign-in asks for full Ads a
 
 | | Free | Starter | Pro |
 |---|---|---|---|
-| Integrations | 2 | 5 | Unlimited |
+| Integrations | Unlimited | Unlimited | Unlimited |
 | History | 30 days | 90 days | 6 months |
 | Refresh | Daily | Every 3 hours | Every 30 minutes |
 | Manual syncs | 1 a day | 10 a day | Unlimited |

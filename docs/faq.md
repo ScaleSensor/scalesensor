@@ -36,7 +36,12 @@ No. You approve access on the platform's own page, or create a limited key in Ap
 
 **Can a Sensor change or delete anything in my accounts?**
 
-It never deletes or closes an account, and never removes apps, listings or earnings. It writes only where you set it up: AI Review Sensor posts replies you approve, Refund Sensor answers Apple refund requests, and in ROAS Sensor, Apple Ads rules you turn live and conversions you choose to send back to ad platforms.
+It never deletes or closes an account, and never removes apps, listings or earnings. It writes only where you set it up:
+
+- **AI Review Sensor** posts replies you approve, or that pass your Auto-send rules.
+- **Refund Sensor** answers Apple refund requests.
+- **ROAS Sensor** changes Apple Ads through rules you turn live, and sends sales back to ad platforms if you turn it on.
+- **ASO Sensor** updates your Google Play listing when you press publish, and sends approved text to App Store Connect. You submit new App Store versions yourself. Promotional text is the exception: it goes live once you send it.
 
 **Do you sell my data or use it to train AI?**
 
@@ -62,11 +67,11 @@ Email hello@scalesensor.com from your account's address with the subject "Data d
 
 **Is there a free plan?**
 
-Yes, with no credit card and no end date. ROAS Sensor and ASO Sensor are free in full. Revenue, Refund and AI Review Sensor each have a free plan with limits.
+Yes, with no credit card. Revenue, Refund and AI Review Sensor each have a free plan with limits and no end date. ROAS Sensor and ASO Sensor are free during beta, with every feature.
 
 **What happens when I reach a free limit?**
 
-Nothing is deleted. Refund Sensor keeps recording refund requests but stops answering them, AI Review Sensor stops writing new drafts, and Revenue Sensor keeps its free history window and number of integrations. Upgrading lifts the limit straight away.
+Nothing is deleted. Refund Sensor keeps recording refund requests but stops answering them, AI Review Sensor stops writing new drafts, and Revenue Sensor keeps its free 30 days of history. Its apps and integrations are unlimited on every plan. Upgrading lifts the limit straight away.
 
 **Can I change or cancel my plan?**
 
