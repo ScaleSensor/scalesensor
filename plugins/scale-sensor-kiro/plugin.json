@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "scale-sensor",
+  "version": "1.0.0",
+  "description": "App Store and Google Play analytics for mobile app teams. Find what users complain about in app reviews and fix it in your code, and ask about ratings, refunds, app revenue, ad spend and ROAS. Read-only access to your own Scale Sensor account.",
+  "author": {
+    "name": "Scale Sensor",
+    "email": "tech@scalesensor.com",
+    "url": "https://scalesensor.com"
+  },
+  "homepage": "https://scalesensor.com/mcp",
+  "repository": "https://github.com/ScaleSensor/scalesensor",
+  "license": "MIT",
+  "keywords": [
+    "scale sensor",
+    "scalesensor",
+    "app reviews",
+    "app store reviews",
+    "google play reviews",
+    "app ratings",
+    "refund requests",
+    "app revenue",
+    "ad spend",
+    "roas"
+  ]
+}
